@@ -1,7 +1,7 @@
 name: Generate SEO pages and sitemap
 on:
   push:
-    branches: [main, seo-clean-episode-pages]
+    branches: [main, seo-clean-episode-pages, publish-rajli-machi-rajli-episode-1]
   pull_request:
     branches: [main]
 permissions:
@@ -29,5 +29,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/generated sitemap.xml hidden-identity last-chance-revenge
+          git add assets/generated sitemap.xml hidden-identity last-chance-revenge rajli-machi-rajli
           if git diff --cached --quiet; then echo "SEO pages are up to date"; else git commit -m "Generate clean episode pages and sitemap"; git push; fi
