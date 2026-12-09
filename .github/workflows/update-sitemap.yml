@@ -2,6 +2,8 @@ name: Generate SEO pages and sitemap
 on:
   push:
     branches: [main, seo-clean-episode-pages]
+  pull_request:
+    branches: [main]
 permissions:
   contents: write
 jobs:
@@ -23,6 +25,7 @@ jobs:
           node generate-episode-pages.js
           node generate-sitemap.js
       - name: Commit generated pages, images and sitemap
+        if: github.event_name == 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
