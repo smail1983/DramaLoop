@@ -1,8 +1,9 @@
-name: Update sitemap
+name: Generate SEO pages and sitemap
 on:
   push:
-    branches:
-      - main
+    branches: [main, seo-clean-episode-pages]
+  pull_request:
+    branches: [main]
 permissions:
   contents: write
 jobs:
@@ -15,16 +16,18 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
-      - name: Generate sitemap from episode data
-        run: node generate-sitemap.js
-      - name: Commit and push sitemap if changed
+      - name: Install image converter
+        run: npm install --no-save sharp
+      - name: Generate WebP episode thumbnails
+        run: node generate-webp.js
+      - name: Generate static episode pages and sitemap
+        run: |
+          node generate-episode-pages.js
+          node generate-sitemap.js
+      - name: Commit generated pages, images and sitemap
+        if: github.event_name == 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sitemap.xml
-          if git diff --cached --quiet; then
-            echo "sitemap.xml is already up to date"
-          else
-            git commit -m "Auto-update sitemap from episode data"
-            git push
-          fi
+          git add assets/generated sitemap.xml hidden-identity last-chance-revenge
+          if git diff --cached --quiet; then echo "SEO pages are up to date"; else git commit -m "Generate clean episode pages and sitemap"; git push; fi
