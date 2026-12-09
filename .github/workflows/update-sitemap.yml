@@ -2,7 +2,6 @@ name: Generate SEO pages and sitemap
 on:
   push:
     branches: [main, seo-clean-episode-pages]
-    paths: ['series-data.json', 'generate-*.js', '.github/workflows/update-sitemap.yml']
 permissions:
   contents: write
 jobs:
