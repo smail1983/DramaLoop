@@ -1,7 +1,7 @@
 name: Generate SEO pages and sitemap
 on:
   push:
-    branches: [main, seo-clean-episode-pages, publish-rajli-machi-rajli-episode-1]
+    branches: [main, seo-clean-episode-pages, publish-rajli-machi-rajli-episode-1, publish-rajli-machi-rajli-episode-2]
   pull_request:
     branches: [main]
 permissions:
