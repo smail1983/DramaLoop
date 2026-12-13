@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://dramaloop.site/sitemap.xml
+Sitemap: https://dramaloop.site/video-sitemap.xml
