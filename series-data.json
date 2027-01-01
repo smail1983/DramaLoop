@@ -401,6 +401,20 @@
           "summary": "يكشف الرجل الكبير لحمزة حقيقة صادمة عن نسبه، فتنهار مريم أمام الأسئلة ويبدأ حمزة البحث عن أبيه الحقيقي. حلقة جديدة من التشويق والأسرار العائلية."
         }
       }
+    },
+    "miftah-dar-jeddi": {
+      "title": "مفتاح دار جدي",
+      "targetEpisodes": 1,
+      "cadence": "single",
+      "episodes": {
+        "1": {
+          "file": "miftah-dar-jeddi-ep1.mp4",
+          "thumbnail": "video-thumbnail.svg",
+          "title": "مفتاح دار جدي — الحلقة 01",
+          "datePublished": "2027-01-01",
+          "summary": "شاهد الحلقة الأولى من مفتاح دار جدي على DramaLoop."
+        }
+      }
     }
   }
 }
