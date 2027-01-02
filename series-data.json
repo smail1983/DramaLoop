@@ -404,8 +404,8 @@
     },
     "miftah-dar-jeddi": {
       "title": "مفتاح دار جدي",
-      "targetEpisodes": 1,
-      "cadence": "single",
+      "targetEpisodes": 2,
+      "cadence": "daily",
       "episodes": {
         "1": {
           "file": "miftah-dar-jeddi-ep1.mp4",
@@ -413,6 +413,13 @@
           "title": "مفتاح دار جدي — الحلقة 01",
           "datePublished": "2027-01-01",
           "summary": "شاهد الحلقة الأولى من مفتاح دار جدي على DramaLoop."
+        },
+        "2": {
+          "file": "miftah-dar-jeddi/ep-1/miftah-dar-jeddi-ep2.mp4",
+          "thumbnail": "video-thumbnail.svg",
+          "title": "مفتاح دار جدي — الحلقة 02",
+          "datePublished": "2027-01-02",
+          "summary": "تابعوا الحلقة الثانية من مسلسل مفتاح دار جدي، واكتشفوا المزيد من أسرار البيت القديم."
         }
       }
     }
